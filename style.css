@@ -1,0 +1,487 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    padding: 0px;
+}
+
+/*navigational bar section*/
+.navbar {
+    background-color: #FFF8ED;
+    padding: 1px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: right;
+}
+  
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+  
+.navbar a {
+    text-decoration: none;
+    color: #304254;
+    font-weight: bold;
+    font-size: 10px;
+    margin: 0 15px;
+}
+  
+.navbar a:hover {
+    color: #99abbe;
+}   
+
+section {
+    padding: 80px 20px;
+}
+
+#home {
+    min-height: 100vh;
+    background-image: url("assests/villa.png");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 6rem 2rem;
+}
+
+.double-border-box {
+    position: relative;
+    width: 900px;  
+    height: 600px;  
+    padding: 40px 60px; 
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    border: 6px solid white; 
+    background: rgba(0,0,0,0.2); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 240px;
+}    
+
+.double-border-box::after {
+    content: "";
+    position: absolute;
+    top: 10px;  
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    border: 2px solid white; 
+    pointer-events: none;
+}
+
+.double-border-box .btn-book {
+    font-size: 16px;
+    padding: 10px 20px;
+}
+
+@font-face {
+    font-family: 'Edwardian';
+    src: url('./fonts/Edwardian.ttf') format('truetype');
+}
+
+.name {
+    font-family: 'Edwardian', cursive;
+    font-size: 100px; 
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.city {
+    font-family: 'Georgia', serif; 
+    font-size: 16px;
+    font-weight: normal;
+    margin: 5px 0;
+}
+
+.tagline {
+    font-family: 'Georgia', serif;
+    font-weight: normal;
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.btn-book {
+    background-color: #b18bb0; 
+    color: white; 
+    padding: 12px 24px;  
+    text-decoration: none;  
+    font-weight: bold;
+    font-size: 18px;
+    display: inline-block; 
+    margin-top: 40px;
+}
+
+
+
+
+
+/*about section*/
+#about {
+    background-color: #642B62;
+    color: white;
+}
+
+.about-text-top {
+    font-family: Georgia;
+    font-weight: normal;
+    font-size: 30px;
+}
+
+.about-images {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.about-images img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+.about-text-bottom {
+    font-family: 'Cyntho Next';
+    font-weight: normal;
+    font-size: 15px;
+    margin-top: 70px;
+}
+
+.about-text-top,
+.about-text-bottom {
+    text-align: center;
+}
+
+
+
+/*villa section*/
+#villas h2 {
+    text-align: center;
+    font-size: 40px;  
+    font-family: 'Georgia'; 
+    font-weight: normal;
+    margin-bottom: 40px;   
+    color: #642B62;      
+}
+
+.villa img {
+    display: block;
+    width: 190px;
+    height: 250px;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    display: block;
+    margin: 0 auto;
+}
+
+.villa-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.villa {
+    width: 200px;
+    text-align: center;
+}
+
+.villa-text {
+    margin-top: 10px; 
+  }
+
+#villas {
+    background-color: #FFF8ED;
+    color: #642B62;
+}
+
+#villas2 {
+    background-color: #B093A8;
+    color: white;
+}
+  
+.gvilla-container {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 40px;    
+    flex-wrap: wrap;  
+    margin: 40px 0;
+}
+
+.gvilla-text {
+    flex: 1.5;  
+    min-width: 250px;  
+    max-width: 400px;  
+    min-height: 250px;  
+    padding: 15px;  
+    margin-right: 20px; 
+    text-align: center;
+}
+
+.gvilla-text h3 {
+    font-family: 'Georgia'; 
+    font-size: 28px;  
+    font-weight: normal;
+    text-align: center;
+    margin-top: 20px;  
+    margin-bottom: 15px; 
+    padding-bottom: 45px; 
+    border-bottom: 1px solid #642B62;
+    width: 50%;  
+    margin-left: auto; 
+    margin-right: auto;      
+}
+
+
+.gvilla-text p {
+    font-family: 'Cyntho Next'; 
+    font-size: 16px; 
+    line-height: 1.5; 
+}
+
+
+.gvilla-image {
+    flex: none;
+    width: 550px;
+    text-align: left; 
+}
+
+
+.gvilla-image img {
+    width: 70%;    
+    height: 550px; 
+    margin-left: -30px; 
+}
+
+
+#villas2 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+    gap: 40px;
+}
+  
+.villas2-box {
+    display: flex;
+    flex-direction: column;
+    max-width: 1100px;
+    justify-content: center;
+    gap: 20px;         
+}
+  
+.villas2-box img {
+    width: 390px;       
+    height: 400px;
+}
+
+.bed-text,
+.couple-text {
+    font-family: 'Cyntho Next';
+    font-weight: normal;
+    font-size: 16px;  
+    max-width: 350px;
+}
+  
+
+/*offers section*/
+#offers {
+    background-color: #FFF8ED;
+    color: #642B62;
+}
+
+#offers h2 {
+    text-align: center;
+    font-size: 40px;  
+    font-family: 'Georgia'; 
+    font-weight: normal;
+    margin-bottom: 40px;   
+    color: #642B62;      
+}
+
+.summer-img {
+    width: 190px;
+    height: 200px;
+}
+
+.wine-img {
+    width: 100px;
+    height: 200px;
+}
+
+.weekend-img {
+    width: 200px;
+    height: 198px;
+}
+
+.offers-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.offers {
+    width: 200px;
+    text-align: center;
+}
+
+.summer-text,
+.wine-text,
+.weekend-text {
+    margin-top: 10px; 
+}
+
+.font2 {
+    font-family: 'Cyntho Next';
+    font-size: 16px;
+}
+
+
+
+
+/*testimonials section*/
+#testimonials {
+    background-color: #642B62;
+    color: white;
+}
+
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.testimonials {
+    width: 300px;
+    margin: 20px;
+    text-align: left;
+}
+
+.testimonials p {
+    margin-top: 20px;
+}
+
+.line {
+    border-top: 1px solid white;
+    width: 180px;
+}
+
+#testimonials-title {
+    text-align: center;
+    font-size: 40px;  
+    font-family: 'Georgia'; 
+    font-weight: normal;
+    margin-bottom: 40px; 
+}
+
+.font3 {
+    font-family: 'Cyntho Next';
+    font-size: 18px;
+}
+
+@font-face {
+    font-family: 'Edwardian';
+    src: url('./fonts/Edwardian.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.font4 {
+    font-family: 'Edwardian', cursive;
+    font-size: 30px;
+}
+
+
+#contacts {
+    position: relative;
+    min-height: 100vh;
+    background-image: url("assests/toasting.png");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: #000000;
+    padding: 6rem 2rem;
+}
+
+.contacts-text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.contacts-text h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.contacts-text h1 {
+    font-size: 40px; 
+    margin: 0;
+}
+
+.contacts-text2 {
+    position: absolute;
+    top: 250px;         
+    left: 20px;
+}
+  
+  .contacts-text2 p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.contacts-text3 {
+    position: absolute;
+    bottom: 20px;
+    right: 60px;
+    text-align: right;
+}
+  
+  .contacts-text3 p {
+    margin: 2px 0;
+}
+
+@font-face {
+    font-family: 'Edwardian';
+    src: url('./fonts/Edwardian.ttf') format('truetype');
+}
+
+.font5 {
+    font-family: 'Edwardian', cursive;
+    font-size: 80px;
+}
+
+.rest {
+    font-size: 'Georgia';
+    font-size: 24px;
+    font-weight: normal;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 1rem;
+    color: white;
+    background: black;
+}
